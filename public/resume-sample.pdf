@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 947 >>
+stream
+BT /F2 26 Tf 64 760 Td (Alex Morgan) Tj ET
+BT /F1 13 Tf 64 722 Td (Full-Stack Developer  |  Bengaluru, India  |  alex@example.com) Tj ET
+BT /F1 11 Tf 64 697 Td ( ) Tj ET
+BT /F2 14 Tf 64 674 Td (Experience) Tj ET
+BT /F1 11 Tf 64 648 Td (Senior Full-Stack Engineer, Lumen Labs \(2023 - Present\)) Tj ET
+BT /F1 11 Tf 64 625 Td (Creative Developer, Pixelforge Studio \(2021 - 2023\)) Tj ET
+BT /F1 11 Tf 64 602 Td (Frontend Developer, Brightside Tech \(2019 - 2020\)) Tj ET
+BT /F1 11 Tf 64 579 Td ( ) Tj ET
+BT /F2 14 Tf 64 556 Td (Skills) Tj ET
+BT /F1 11 Tf 64 530 Td (React, Next.js, TypeScript, Node.js, Three.js, GSAP, PostgreSQL, AWS, Figma) Tj ET
+BT /F1 11 Tf 64 507 Td ( ) Tj ET
+BT /F2 14 Tf 64 484 Td (Education) Tj ET
+BT /F1 11 Tf 64 458 Td (B.Tech Computer Science, IIT Madras \(2015 - 2019\)) Tj ET
+BT /F1 11 Tf 64 435 Td ( ) Tj ET
+BT /F1 9 Tf 64 412 Td (Sample resume - replace it by uploading your own PDF in Sanity Studio > Profile.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001249 00000 n 
+0000001319 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1394
+%%EOF
